@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Anton&family=JetBrains+Mono&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Anton", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-primary: #FF6B35; /* Saffron-like orange for Bharat vibe */
+  --color-secondary: #004E64;
+  --color-accent: #25A18E;
+  --color-os-bg: #0A0A0A;
+  --color-os-surface: #141414;
+  --color-os-border: #222222;
+}
+
+@layer base {
+  body {
+    @apply bg-os-bg text-white font-sans antialiased;
+  }
+}
+
+.brutal-border {
+  @apply border-2 border-white;
+}
+
+.glow-primary {
+  box-shadow: 0 0 20px rgba(255, 107, 53, 0.3);
+}
+

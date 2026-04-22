@@ -1,0 +1,14 @@
+{
+  "name": "Bharat-OS AI",
+  "description": "An open-source, multilingual, voice-first AI assistant optimized for India's digital infrastructure, supporting Kannada, Hindi, and more.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "Unified Intelligence Core",
+    "Multilingual Voice Interaction",
+    "Real-time Knowledge Retrieval",
+    "Digital News & Media Integration",
+    "Native Indic Language Support"
+  ]
+}
